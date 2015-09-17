@@ -18,6 +18,8 @@ An integral part of any CTF event is the scoreboard.  The scoreboard serves two 
 
 ###Hacker's view###
 The CTF event participants ('hackers') need certain functions to be provided by the scoreboard.  
-1  **Challenge Presentation** - The hacker needs to be able to access the challenges to participate in the event.  A web interface is intuitive and provides flexibility in how the challenge itself is presented.
-2  **Flag Submission** - The hacker should have a way to submit the flag(s) that s/he has captured.  Again, a web interface is well-suited to this task (e.g., as opposed to e-mail).
+1  **Challenge Presentation** - The hacker needs to be able to access the challenges to participate in the event.  A web interface is intuitive and provides flexibility in how the challenge itself is presented.  
+
+2  **Flag Submission** - The hacker should have a way to submit the flag(s) that s/he has captured.  Again, a web interface is well-suited to this task (e.g., as opposed to e-mail).  
+
 3  **Team/User Registration** - The hacker would like some personalized feedback from the event (like knowing how many points they've accrued or which challenges they've solved) and this requires the ability to register with the site. Additionally, any individual hacker would like the ability to join a team of friends or like-minded individuals to tackle the event jointly.
