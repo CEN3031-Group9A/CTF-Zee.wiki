@@ -50,8 +50,8 @@ http://ctftime.org
   c)  OpenID integration  
   d)  IRC interface
 
-3) What about CTFd wasn't flexible enough?
-  a) not enough features in admin?
-  b) Better score graph? 
-  c) More streamlined interface?
+3) What about CTFd wasn't flexible enough?  
+  a) not enough features in admin?  
+  b) Better score graph?  
+  c) More streamlined interface?  
 
