@@ -25,6 +25,6 @@ The CTF event participants ('hackers') need certain functions to be provided by 
 ###Event Organizer's View###
 The CTF event organizer also needs certain functions to be available for setting up as well as administering the CTF event.
 1)  **Challenge-board Creation** - The event organizer should have access to a farily straightforward method of defining challenge categories, and subsequently adding challenges (with point values and flag values) to the challenge board.  
-2)  **Event Deployment** - The event organizer should be able to toggle the event from a dormant to active state, so as to prevent premature (or overdue) participation.
-3)  **User/Team management** - The event organizer should be able to manually manage the team and user roles in the case that team-switching (or renaming, or any other team/member related actions) is locked-down but needed.
+2)  **Event Deployment** - The event organizer should be able to toggle the event from a dormant to active state, so as to prevent premature (or overdue) participation.  
+3)  **User/Team management** - The event organizer should be able to manually manage the team and user roles in the case that team-switching (or renaming, or any other team/member related actions) is locked-down but needed.  
 4)  **Usage Metrics** - The event organizer should be able to receive detailed analysis of the web-app's usage including page visits, link clicks, challenge solve rates, user/team statistics.  These will be valuable for the organizer to design better CTFs as well as potentially identify abuse or misuse of the site itself.
