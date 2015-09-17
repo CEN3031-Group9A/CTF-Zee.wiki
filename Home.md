@@ -23,7 +23,7 @@ The CTF event participants ('hackers') need certain functions to be provided by 
 3)  **Team/User Registration** - The hacker would like some personalized feedback from the event (like knowing how many points they've accrued or which challenges they've solved) and this requires the ability to register with the site. Additionally, any individual hacker would like the ability to join a team of friends or like-minded individuals to tackle the event jointly.
 
 ###Event Organizer's View###
-The CTF event organizer also needs certain functions to be available for setting up as well as administering the CTF event.
+The CTF event organizer also needs certain functions to be available for setting up as well as administering the CTF event.  
 1)  **Challenge-board Creation** - The event organizer should have access to a farily straightforward method of defining challenge categories, and subsequently adding challenges (with point values and flag values) to the challenge board.  
 2)  **Event Deployment** - The event organizer should be able to toggle the event from a dormant to active state, so as to prevent premature (or overdue) participation.  
 3)  **User/Team management** - The event organizer should be able to manually manage the team and user roles in the case that team-switching (or renaming, or any other team/member related actions) is locked-down but needed.  
