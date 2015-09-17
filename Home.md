@@ -44,9 +44,14 @@ http://ctftime.org
   b)  User/Team registration  
   c)  Admin challengeboard creation  
 
-2)  What features would you like to add?  
-  a)  Better score graph?  
-  b)  User/Team registration  
-  c)  theming/styling (challenge board orientation, colors, images)  
-  d)  OpenID integration  
-  e)  
+2)  What features would you like to add?   
+  a)  User/Team registration  
+  b)  theming/styling (challenge board orientation, colors, images)  
+  c)  OpenID integration  
+  d)  IRC interface
+
+3) What about CTFd wasn't flexible enough?
+  a) not enough features in admin?
+  b) Better score graph? 
+  c) More streamlined interface?
+
