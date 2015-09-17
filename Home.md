@@ -32,5 +32,5 @@ The CTF event organizer also needs certain functions to be available for setting
 ----------
 
 ##Resources##
-http://ctfd.io
+http://ctfd.io  
 http://ctftime.org
