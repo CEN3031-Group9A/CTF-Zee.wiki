@@ -34,3 +34,19 @@ The CTF event organizer also needs certain functions to be available for setting
 ##Resources##
 http://ctfd.io  
 http://ctftime.org
+
+
+----------
+
+##Questions to ask Doug##  
+1)  What features does CTFd have that you want to keep?  
+  a)  key submission (regex vs literal)
+  b)  User/Team registration  
+  c)  Admin challengeboard creation  
+
+2)  What features would you like to add?  
+  a)  Better score graph?  
+  b)  User/Team registration  
+  c)  theming/styling (challenge board orientation, colors, images)  
+  d)  OpenID integration  
+  e)  
